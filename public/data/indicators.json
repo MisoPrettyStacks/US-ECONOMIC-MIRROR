@@ -15,10 +15,10 @@
       "name": "Unemployment Rate",
       "unit": "Percent",
       "category": "Labor",
-      "value": 4.1,
-      "previousValue": 4.2,
-      "percentChange": -2.380952380952394,
-      "date": "2026-10-01"
+      "value": 4,
+      "previousValue": 4.1,
+      "percentChange": -2.439024390243894,
+      "date": "2026-11-01"
     },
     {
       "seriesId": "CPIAUCSL",
@@ -104,11 +104,11 @@
       "name": "Nonfarm Payrolls",
       "unit": "Thousands of Persons",
       "category": "Employment",
-      "value": 159293,
-      "previousValue": 159128,
-      "percentChange": 0.10369011110552512,
-      "date": "2026-10-01"
+      "value": 159209,
+      "previousValue": 159215,
+      "percentChange": -0.003768489149891656,
+      "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-04T09:19:33.887Z"
+  "lastRefresh": "2026-12-04T19:57:40.526Z"
 }

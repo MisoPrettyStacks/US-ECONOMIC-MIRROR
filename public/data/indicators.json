@@ -64,10 +64,10 @@
       "name": "Goods and Services Trade Balance",
       "unit": "Millions of Dollars",
       "category": "Trade",
-      "value": -105047,
-      "previousValue": -105737,
-      "percentChange": 0.6525624899514834,
-      "date": "2026-09-01"
+      "value": -120267,
+      "previousValue": -104535,
+      "percentChange": -15.049504950495049,
+      "date": "2026-10-01"
     },
     {
       "seriesId": "INDPRO",
@@ -110,5 +110,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-08T05:49:40.729Z"
+  "lastRefresh": "2026-12-08T17:17:13.327Z"
 }

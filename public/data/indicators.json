@@ -45,9 +45,9 @@
       "unit": "Percent",
       "category": "Interest Rates",
       "value": 5.01,
-      "previousValue": 5.08,
-      "percentChange": -1.3779527559055174,
-      "date": "2026-12-04"
+      "previousValue": 5.01,
+      "percentChange": 0,
+      "date": "2026-12-07"
     },
     {
       "seriesId": "GFDEBTN",
@@ -110,5 +110,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-08T17:17:13.327Z"
+  "lastRefresh": "2026-12-09T02:57:14.289Z"
 }

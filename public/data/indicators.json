@@ -45,10 +45,10 @@
       "name": "10-Year Treasury Yield",
       "unit": "Percent",
       "category": "Interest Rates",
-      "value": 4.92,
-      "previousValue": 5.01,
-      "percentChange": -1.7964071856287396,
-      "date": "2026-12-09"
+      "value": 4.93,
+      "previousValue": 4.92,
+      "percentChange": 0.2032520325203209,
+      "date": "2026-12-10"
     },
     {
       "seriesId": "GFDEBTN",
@@ -111,5 +111,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-11T04:51:21.176Z"
+  "lastRefresh": "2026-12-11T22:31:29.331Z"
 }

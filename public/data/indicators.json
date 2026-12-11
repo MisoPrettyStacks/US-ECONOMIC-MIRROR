@@ -25,9 +25,10 @@
       "name": "Inflation Rate",
       "unit": "Index 1982-1984=100",
       "category": "Prices",
-      "value": 3.82,
-      "percentChange": 0,
-      "date": "2026-10-01"
+      "value": 3.73,
+      "previousValue": 3.82,
+      "percentChange": -2.356020942408373,
+      "date": "2026-11-01"
     },
     {
       "seriesId": "FEDFUNDS",
@@ -44,10 +45,10 @@
       "name": "10-Year Treasury Yield",
       "unit": "Percent",
       "category": "Interest Rates",
-      "value": 5.01,
+      "value": 4.92,
       "previousValue": 5.01,
-      "percentChange": 0,
-      "date": "2026-12-08"
+      "percentChange": -1.7964071856287396,
+      "date": "2026-12-09"
     },
     {
       "seriesId": "GFDEBTN",
@@ -110,5 +111,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-10T11:42:54.702Z"
+  "lastRefresh": "2026-12-11T04:51:21.176Z"
 }

@@ -75,20 +75,20 @@
       "name": "Industrial Production",
       "unit": "Index 2017=100",
       "category": "Production",
-      "value": 102.2421,
-      "previousValue": 102.6785,
-      "percentChange": -0.42501594783718705,
-      "date": "2026-10-01"
+      "value": 102.2902,
+      "previousValue": 102.4152,
+      "percentChange": -0.1220521953772487,
+      "date": "2026-11-01"
     },
     {
       "seriesId": "RSAFS",
       "name": "Retail Sales",
       "unit": "Millions of Dollars",
       "category": "Consumer",
-      "value": 748220,
-      "previousValue": 746637,
-      "percentChange": 0.21201735247516532,
-      "date": "2026-10-01"
+      "value": 748738,
+      "previousValue": 748693,
+      "percentChange": 0.006010474253131792,
+      "date": "2026-11-01"
     },
     {
       "seriesId": "HOUST",
@@ -111,5 +111,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-16T08:11:28.399Z"
+  "lastRefresh": "2026-12-16T20:28:14.306Z"
 }

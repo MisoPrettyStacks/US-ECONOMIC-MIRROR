@@ -95,10 +95,10 @@
       "name": "Housing Starts",
       "unit": "Thousands of Units",
       "category": "Housing",
-      "value": 1309,
-      "previousValue": 1191,
-      "percentChange": 9.907640638119227,
-      "date": "2026-10-01"
+      "value": 1191,
+      "previousValue": 1282,
+      "percentChange": -7.098283931357255,
+      "date": "2026-11-01"
     },
     {
       "seriesId": "PAYEMS",
@@ -111,5 +111,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-17T11:58:32.534Z"
+  "lastRefresh": "2026-12-17T17:35:28.029Z"
 }

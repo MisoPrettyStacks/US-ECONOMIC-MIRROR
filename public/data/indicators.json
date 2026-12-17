@@ -45,20 +45,20 @@
       "name": "10-Year Treasury Yield",
       "unit": "Percent",
       "category": "Interest Rates",
-      "value": 4.84,
-      "previousValue": 4.86,
-      "percentChange": -0.4115226337448655,
-      "date": "2026-12-15"
+      "value": 4.9,
+      "previousValue": 4.84,
+      "percentChange": 1.2396694214876136,
+      "date": "2026-12-16"
     },
     {
       "seriesId": "GFDEBTN",
       "name": "Federal Debt",
       "unit": "Millions of Dollars",
       "category": "Fiscal",
-      "value": 39462398,
-      "previousValue": 39065421,
-      "percentChange": 1.0161851321146647,
-      "date": "2026-04-01"
+      "value": 40171825,
+      "previousValue": 39462398,
+      "percentChange": 1.7977290685680076,
+      "date": "2026-07-01"
     },
     {
       "seriesId": "BOPGSTB",
@@ -111,5 +111,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-17T17:35:28.029Z"
+  "lastRefresh": "2026-12-17T21:33:54.772Z"
 }

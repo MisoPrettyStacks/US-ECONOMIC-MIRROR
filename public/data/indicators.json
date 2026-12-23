@@ -5,9 +5,9 @@
       "name": "Real GDP",
       "unit": "Billions of Chained 2017 Dollars",
       "category": "Output",
-      "value": 24665.201,
+      "value": 24663.36,
       "previousValue": 24408.011,
-      "percentChange": 1.0537114228603155,
+      "percentChange": 1.0461688172788925,
       "date": "2026-07-01"
     },
     {
@@ -46,9 +46,9 @@
       "unit": "Percent",
       "category": "Interest Rates",
       "value": 5.02,
-      "previousValue": 4.98,
-      "percentChange": 0.8032128514056053,
-      "date": "2026-12-21"
+      "previousValue": 5.02,
+      "percentChange": 0,
+      "date": "2026-12-22"
     },
     {
       "seriesId": "GFDEBTN",
@@ -111,5 +111,5 @@
       "date": "2026-11-01"
     }
   ],
-  "lastRefresh": "2026-12-23T12:46:23.233Z"
+  "lastRefresh": "2026-12-23T22:20:27.030Z"
 }

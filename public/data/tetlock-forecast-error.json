@@ -1,6 +1,6 @@
 {
-  "failedAt": "2026-12-24T03:52:20.317Z",
-  "message": "No response content from OpenAI",
+  "failedAt": "2026-12-24T12:54:47.711Z",
+  "message": "Unterminated string in JSON at position 12948",
   "openaiBaseUrl": "https://openrouter.ai/api/v1",
   "openaiModel": "openrouter/free",
   "hasApiKey": true
